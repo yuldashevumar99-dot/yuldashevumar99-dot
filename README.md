@@ -26,23 +26,23 @@ Third row, ninth star. Its flower has seven petals. The other 47 have eight.
 
 Everything here is fixed. The ones that aren't fixed yet are not on this list.
 
-<sub>\* Someone else reported it too, so we share the credit. AI does a lot of the reading and testing for me. Nothing gets sent until there's proof. The stories are in [advisories](https://github.com/yuldashevumar99-dot/advisories).</sub>
+<sub>\* Someone else reported it too, so we share the credit. AI does a lot of the reading and testing for me. Nothing gets sent until there's proof. The stories are in [advisories](https://github.com/UMAR-YULDOSHEV/advisories).</sub>
 
 ## Things I built
 
 <table>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://yuldashevumar99-dot.github.io/your-regex-is-next/"><img src="assets/regex.png" width="100%" alt="Your regex is next: a wall of blue star tiles, stuck in the middle of a turn because of one orange star"></a>
-<h3><a href="https://github.com/yuldashevumar99-dot/your-regex-is-next">Your regex is next</a></h3>
-<p>Paste a regex. If a stranger can freeze your server with it, you get the text that does it. Every star on that wall is a visitor, and you can make them all wait. <a href="https://yuldashevumar99-dot.github.io/your-regex-is-next/">Try it</a>.</p>
+<a href="https://umar-yuldoshev.github.io/your-regex-is-next/"><img src="assets/regex.png" width="100%" alt="Your regex is next: a wall of blue star tiles, stuck in the middle of a turn because of one orange star"></a>
+<h3><a href="https://github.com/UMAR-YULDOSHEV/your-regex-is-next">Your regex is next</a></h3>
+<p>Paste a regex. If a stranger can freeze your server with it, you get the text that does it. Every star on that wall is a visitor, and you can make them all wait. <a href="https://umar-yuldoshev.github.io/your-regex-is-next/">Try it</a>.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://yuldashevumar99-dot.github.io/along/"><img src="assets/along.jpg" width="100%" alt="Along: a study timer over a window with a cat looking at the sea at dusk"></a>
-<h3><a href="https://github.com/yuldashevumar99-dot/along">Along</a></h3>
-<p>A study timer with a cat who watches you work. Five windows to sit at. The music isn't recorded, a Python script makes it. <a href="https://yuldashevumar99-dot.github.io/along/">Open it</a>.</p>
+<a href="https://umar-yuldoshev.github.io/along/"><img src="assets/along.jpg" width="100%" alt="Along: a study timer over a window with a cat looking at the sea at dusk"></a>
+<h3><a href="https://github.com/UMAR-YULDOSHEV/along">Along</a></h3>
+<p>A study timer with a cat who watches you work. Five windows to sit at. The music isn't recorded, a Python script makes it. <a href="https://umar-yuldoshev.github.io/along/">Open it</a>.</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://apps.microsoft.com/detail/9NG2LJ5P0CH4"><img src="assets/readcat.jpg" width="100%" alt="ReadCat: a tired cat in glasses reading a PDF at 3 AM"></a>
@@ -52,13 +52,13 @@ Everything here is fixed. The ones that aren't fixed yet are not on this list.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/yuldashevumar99-dot/imlo-bot"><img src="assets/imlo.jpg" width="100%" alt="The word Imlo written with a fountain pen"></a>
-<h3><a href="https://github.com/yuldashevumar99-dot/imlo-bot">Imlo</a></h3>
+<a href="https://github.com/UMAR-YULDOSHEV/imlo-bot"><img src="assets/imlo.jpg" width="100%" alt="The word Imlo written with a fountain pen"></a>
+<h3><a href="https://github.com/UMAR-YULDOSHEV/imlo-bot">Imlo</a></h3>
 <p>A Telegram bot that fixes your Uzbek. It already writes the new Uzbek alphabet, months before it starts in April 2027.</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://apps.microsoft.com/detail/9NV8NWB1CLTB"><img src="assets/screen-scanner.jpg" width="100%" alt="Screen Scanner: a meeting note on the left, its text on the right"></a>
-<h3><a href="https://github.com/yuldashevumar99-dot/screen-scanner">Screen Scanner</a></h3>
+<h3><a href="https://github.com/UMAR-YULDOSHEV/screen-scanner">Screen Scanner</a></h3>
 <p>Alt+C, drag, and any text on your screen is on your clipboard. Even the error message that won't let you select it. Works offline. On the Microsoft Store.</p>
 </td>
 </tr>
@@ -69,9 +69,9 @@ Everything here is fixed. The ones that aren't fixed yet are not on this list.
 <p>A hacking machine built around a real CVE. It looks like a farm startup. It's full of traps for people who let an AI play for them. The first group that tried it didn't finish. Private.</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://yuldashevumar99-dot.github.io/counterforce-game/"><img src="assets/counterforce.jpg" width="100%" alt="Counterforce: a row of missiles crossing a dark map of Europe towards a red circle of defences"></a>
-<h3><a href="https://github.com/yuldashevumar99-dot/counterforce-game">Counterforce</a></h3>
-<p>A strategy game where you don't lose because you're weak. You lose because you run out of interceptors. <a href="https://yuldashevumar99-dot.github.io/counterforce-game/">Play it</a> in your browser.</p>
+<a href="https://umar-yuldoshev.github.io/counterforce-game/"><img src="assets/counterforce.jpg" width="100%" alt="Counterforce: a row of missiles crossing a dark map of Europe towards a red circle of defences"></a>
+<h3><a href="https://github.com/UMAR-YULDOSHEV/counterforce-game">Counterforce</a></h3>
+<p>A strategy game where you don't lose because you're weak. You lose because you run out of interceptors. <a href="https://umar-yuldoshev.github.io/counterforce-game/">Play it</a> in your browser.</p>
 </td>
 </tr>
 </table>
@@ -92,4 +92,4 @@ Everything here is fixed. The ones that aren't fixed yet are not on this list.
 2. The maintainer hears it first. You hear it after the fix.
 3. No proof, no report.
 
-[Website](https://yuldashevumar99-dot.github.io) · [LinkedIn](https://www.linkedin.com/in/umaryuldashev) · [Email](mailto:yuldashevumar99@gmail.com)
+[Website](https://umar-yuldoshev.github.io) · [LinkedIn](https://www.linkedin.com/in/umaryuldashev) · [Email](mailto:yuldashevumar99@gmail.com)
