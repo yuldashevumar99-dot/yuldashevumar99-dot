@@ -32,6 +32,13 @@ Everything here is fixed. The ones that aren't fixed yet are not on this list.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://yuldashevumar99-dot.github.io/your-regex-is-next/"><img src="assets/regex.png" width="100%" alt="Your regex is next: a wall of blue star tiles, stuck in the middle of a turn because of one orange star"></a>
+<h3><a href="https://github.com/yuldashevumar99-dot/your-regex-is-next">Your regex is next</a></h3>
+<p>Paste a regex. If a stranger can freeze your server with it, you get the text that does it. Every star on that wall is a visitor, and you can make them all wait. <a href="https://yuldashevumar99-dot.github.io/your-regex-is-next/">Try it</a>.</p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://yuldashevumar99-dot.github.io/along/"><img src="assets/along.jpg" width="100%" alt="Along: a study timer over a window with a cat looking at the sea at dusk"></a>
 <h3><a href="https://github.com/yuldashevumar99-dot/along">Along</a></h3>
