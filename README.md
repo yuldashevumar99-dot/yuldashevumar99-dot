@@ -69,14 +69,14 @@ On the bench: CodeQL, Burp, ZAP, ffuf, Nmap, Kali and Docker.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/furrow.jpg" width="100%" alt="A drone over green and golden fields, with mountains behind. The cover of Furrow, a made-up farm startup">
-<h3>Furrow</h3>
-<p>A hacking machine built around a real CVE. It looks like a farm startup. It's full of traps for people who let an AI play for them. The first group that tried it didn't finish. Private.</p>
+<a href="https://github.com/UMAR-YULDOSHEV/furrow"><img src="assets/furrow.jpg" width="100%" alt="A drone over green and golden fields, with mountains behind. The cover of Furrow, a made-up farm startup"></a>
+<h3><a href="https://github.com/UMAR-YULDOSHEV/furrow">Furrow</a></h3>
+<p>A hacking machine built around a real CVE. It looks like a farm startup. It's full of traps for people who let an AI play for them. The first group that tried it didn't finish.</p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/meridian.jpg" width="100%" alt="A dark office building at night, mirrored in the wet ground. One window is lit">
-<h3>Meridian</h3>
-<p>A company helpdesk with one way in, from a forgotten backup to root. A script hacks it from start to finish, so I know it's still broken. Private.</p>
+<a href="https://github.com/UMAR-YULDOSHEV/meridian"><img src="assets/meridian.jpg" width="100%" alt="A dark office building at night, mirrored in the wet ground. One window is lit"></a>
+<h3><a href="https://github.com/UMAR-YULDOSHEV/meridian">Meridian</a></h3>
+<p>A company helpdesk with one way in, all the way to root. GitHub builds it and hacks it after every change, so I know it's still broken. It starts with one command.</p>
 </td>
 </tr>
 </table>
