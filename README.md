@@ -69,12 +69,12 @@ On the bench: CodeQL, Burp, ZAP, ffuf, Nmap, Kali and Docker.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/furrow.jpg" width="100%" alt="The website of Furrow, a made-up farm startup. On top of it a terminal: Furrow solved, all five flags found">
+<img src="assets/furrow.jpg" width="100%" alt="A drone over green and golden fields, with mountains behind. The cover of Furrow, a made-up farm startup">
 <h3>Furrow</h3>
 <p>A hacking machine built around a real CVE. It looks like a farm startup. It's full of traps for people who let an AI play for them. The first group that tried it didn't finish. Private.</p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/meridian.jpg" width="100%" alt="The IT helpdesk of Meridian, a made-up company. On top of it a terminal: solved, full chain verified">
+<img src="assets/meridian.jpg" width="100%" alt="A dark office building at night, mirrored in the wet ground. One window is lit">
 <h3>Meridian</h3>
 <p>A company helpdesk with one way in, from a forgotten backup to root. A script hacks it from start to finish, so I know it's still broken. Private.</p>
 </td>
